@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+
+# Editor runtime output / user data
+SaveBackups/
+SaveEditorFavorites.json
+BasesExport.json
+
+# Large game map assets (not shipped)
+mapnorth.png
+mapsouth.png
+
+# OS
+Thumbs.db
+desktop.ini
